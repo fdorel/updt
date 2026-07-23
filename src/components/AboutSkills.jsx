@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { FiCode, FiPalette, FiMonitor, FiAward, FiStar } from 'react-icons/fi';
+import { FiCode, FiMonitor, FiAward, FiStar } from 'react-icons/fi';
 
 const AboutSkills = () => {
   const skills = [
